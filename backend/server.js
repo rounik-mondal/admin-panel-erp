@@ -21,7 +21,7 @@ const LedgerStudent = require('./models/LedgerStudent');
 const LedgerTransaction = require('./models/LedgerTransaction');
 
 const app = express();
-const PORT = 3001;
+const PORT = process.env.PORT || 10000; //optimised for render
 
 
 app.use(cors());
