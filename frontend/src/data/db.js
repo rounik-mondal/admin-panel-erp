@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:3001/api';
+const API_BASE = 'https://admin-panel-erp.onrender.com/api';
 
 // Dashboard data
 export const getDashboardData = async () => {
